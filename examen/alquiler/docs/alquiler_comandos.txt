@@ -1,0 +1,8 @@
+# Sistema de Alquiler - Backend
+GET /api/properties/
+GET /api/rentals/
+POST /api/rentals/
+DELETE /api/rentals/30/
+INFO: rental created successfully
+INFO: rentals service active
+WARN: rentals delay detected
